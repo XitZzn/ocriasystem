@@ -10,7 +10,7 @@ const navItems = [
     { linkText: 'Edge Function', href: '/edge' },
     { linkText: 'Blobs', href: '/blobs' },
     { linkText: 'Classics', href: '/classics' },
-    { linkText: 'Middleware', href: '/middleware' },
+    { linkText: 'Proxy', href: '/proxy' },
     { linkText: 'Routing', href: '/routing' }
 ];
 
